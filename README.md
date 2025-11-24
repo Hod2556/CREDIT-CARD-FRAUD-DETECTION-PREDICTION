@@ -174,17 +174,3 @@ For predictions, the API should:
 3. Load the RandomForest model
 4. Return fraud probability and prediction
 
----
-
-## 📝 Author
-
-**Opeyemi Oladapo**
-
-If you want, I can generate:
-
-* A complete FastAPI backend
-* A Streamlit GUI app
-* A PDF version of this README
-* Fully modular Python project files
-
-Just tell me!
